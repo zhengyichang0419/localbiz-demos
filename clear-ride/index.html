@@ -157,8 +157,9 @@
   .feature img{width:100%;height:clamp(220px,38vw,420px);object-fit:cover;display:block}
   .thumbs{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:18px}
   @media (min-width:700px){ .thumbs{grid-template-columns:repeat(4,1fr)} }
-  .thumbs figure{margin:0;background:var(--ink-2);border:1px solid var(--line);border-radius:var(--r-md);overflow:hidden}
+  .thumbs figure{position:relative;margin:0;background:var(--ink-2);border:1px solid var(--line);border-radius:var(--r-md);overflow:hidden}
   .thumbs img{width:100%;aspect-ratio:1/1;object-fit:cover;display:block}
+  .thumbs .badge{position:absolute;left:8px;bottom:8px;font-size:10px;letter-spacing:.08em;text-transform:uppercase;background:rgba(14,17,19,.78);color:var(--muted);padding:3px 6px;border-radius:4px}
 
   @media (prefers-reduced-motion:reduce){
     html{scroll-behavior:auto}
@@ -226,9 +227,10 @@
       <div class="thumbs">
         <figure><img src="https://lh3.googleusercontent.com/grass-cs/AL4_8Wj9nf6icyrcgLcWZps-I6cK_YPbQZlnakZ-XQ1MHZDy7PQLWbLUBw11FsX1yUqSw8TwEmgxdmLCSHUXa1sKKLZIAB7GHUqtWAOlP5uZIhMTgWbzP6Fx2D_sbFyMlD3lvuiSSvBDRqwlCG4=s1600" alt="ClearRide Mobile Detailing — recent work" loading="lazy"></figure>
         <figure><img src="https://lh3.googleusercontent.com/grass-cs/AL4_8WivxtdOyUz4Zy6j9zY-aKeKNbslJh8O0djhsfr5rkxasIXzPSf8W25H9--IXBZ9VXs04bSs9ISOOSNBRS_m8pWV499_o0-76nkctGp-uZpnWkONrISc_phitvFVBwzlxjYyJsCZhX-Wlzk=s1600" alt="ClearRide Mobile Detailing — recent work" loading="lazy"></figure>
-        <figure><img src="https://lh3.googleusercontent.com/grass-cs/AL4_8Whuk8kvOQoYo4UAau4ip0gyzmwnlXM6WCHOFuJzkx642iRtU79PLWIGi6j3aHMvUI01W-VMdxjd18VwON6wVaRlpuVAY6r3ssWL5K8AXUeGTuFuEFm15Ww-kI3Ts3wx-aiQt357TBRjLKSr=s1600" alt="ClearRide Mobile Detailing — recent work" loading="lazy"></figure>
+        <figure class="is-stock"><img src="https://images.pexels.com/photos/14542677/pexels-photo-14542677.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="Stock photo for layout preview" loading="lazy"><span class="badge">Stock</span></figure>
+        <figure class="is-stock"><img src="https://images.pexels.com/photos/5233285/pexels-photo-5233285.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="Stock photo for layout preview" loading="lazy"><span class="badge">Stock</span></figure>
       </div>
-      <p class="area__note">Small photos: this business's own Google listing.</p>
+      <p class="area__note">Small photos: the business's own Google photos; stock images fill the gaps.</p>
     </div>
   </section>
 
