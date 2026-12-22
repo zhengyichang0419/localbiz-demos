@@ -69,7 +69,11 @@
   .section-head h2{font-size:clamp(24px,5vw,34px)}
   .section-head p{margin-top:12px;color:var(--muted);font-size:16px}
 
-  .hero{padding:var(--s4) 0 var(--s5);border-bottom:1px solid var(--line)}
+  .hero{position:relative;overflow:hidden;padding:var(--s4) 0 var(--s5);border-bottom:1px solid var(--line);background:#0E1113}
+  .hero::before{content:"";position:absolute;inset:0;background:url('https://images.pexels.com/photos/33093191/pexels-photo-33093191.jpeg?auto=compress&cs=tinysrgb&w=1600') center/cover no-repeat;opacity:.34}
+  .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,17,19,.5),rgba(14,17,19,.92))}
+  .hero .wrap{position:relative;z-index:1}
+  .hero-credit{display:block;margin-top:14px;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
   .hero .wrap{display:grid;gap:var(--s4)}
   .hero h1{font-size:clamp(30px,7.4vw,52px);letter-spacing:-.025em}
   .hero__sub{margin-top:var(--s2);color:var(--muted);font-size:17px;max-width:44ch}
@@ -149,6 +153,12 @@
   .footer-legal{margin-top:var(--s3);padding-top:var(--s3);border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between;font-size:13px;color:var(--muted)}
   .footer-legal p{font-size:13px}
 
+  .gallery{display:grid;gap:16px}
+  @media (min-width:700px){ .gallery{grid-template-columns:1fr 1fr} }
+  .gallery figure{margin:0;background:var(--ink-2);border:1px solid var(--line);border-radius:var(--r-md);overflow:hidden}
+  .gallery img{width:100%;height:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+  .gallery .span-2{grid-column:1/-1}
+
   @media (prefers-reduced-motion:reduce){
     html{scroll-behavior:auto}
     *{transition:none !important;animation:none !important}
@@ -199,6 +209,23 @@
         <blockquote>Cannot recommend Sam enough! He is extremely thorough and meticulous and went over every inch of the inside and outside of my car. It looks better than the day I bought it! Will definitely be booking in again.</blockquote>
         <figcaption><strong>Holly R.</strong> — Google review, 2023</figcaption>
       </figure>
+      <p class="hero-credit">Preview layout — stock photo placeholder.</p>
+    </div>
+  </section>
+
+
+  <section id="work">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Recent work</span>
+        <h2>From recent jobs</h2>
+      </div>
+      <div class="gallery">
+        <figure class="span-2"><img src="https://images.pexels.com/photos/14542677/pexels-photo-14542677.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="Sam's Car Cleaning — recent work" loading="lazy"></figure>
+        <figure><img src="https://images.pexels.com/photos/5233285/pexels-photo-5233285.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="Sam's Car Cleaning — recent work" loading="lazy"></figure>
+        <figure><img src="https://images.pexels.com/photos/4876678/pexels-photo-4876678.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="Sam's Car Cleaning — recent work" loading="lazy"></figure>
+      </div>
+      <p class="area__note">Stock imagery — for layout preview only; replace with this business's own photos.</p>
     </div>
   </section>
 
@@ -206,7 +233,7 @@
     <div class="wrap">
       <div class="section-head">
         <span class="eyebrow">Services</span>
-        <h2>Five ways to get your car back to new</h2>
+        <h2>What we do</h2>
         <p>Interior and exterior cleaning, plus headlight restoration — done by hand with care.</p>
       </div>
 
@@ -231,14 +258,20 @@
         </article>
         <article class="card">
           <div class="card__icon" aria-hidden="true">04</div>
-          <h3>Ceramic Coating</h3>
-          <p>Paint protection that makes future washes easier and keeps the shine for longer.</p>
+          <h3>Headlight Restoration</h3>
+          <p>Removing the cloudy look that builds up over the years.</p>
           <p class="card__price">Quote on request</p>
         </article>
         <article class="card">
           <div class="card__icon" aria-hidden="true">05</div>
-          <h3>Mobile Wash</h3>
-          <p>Headlight restoration — removing the cloudy look that builds up over the years.</p>
+          <h3>Paint Protection</h3>
+          <p>A protective finish that makes future washes easier and keeps the shine for longer.</p>
+          <p class="card__price">Quote on request</p>
+        </article>
+        <article class="card">
+          <div class="card__icon" aria-hidden="true">06</div>
+          <h3>Maintenance Wash</h3>
+          <p>A regular clean to keep your car looking its best.</p>
           <p class="card__price">Quote on request</p>
         </article>
       </div>
@@ -385,8 +418,9 @@
               <option>Exterior Detail</option>
               <option>Interior Detail</option>
               <option>Full Detail</option>
-              <option>Ceramic Coating</option>
-              <option>Mobile Wash</option>
+              <option>Headlight Restoration</option>
+              <option>Paint Protection</option>
+              <option>Maintenance Wash</option>
             </select>
           </div>
           <div class="field">
@@ -418,8 +452,9 @@
           <li><a href="#services">Exterior Detail</a></li>
           <li><a href="#services">Interior Detail</a></li>
           <li><a href="#services">Full Detail</a></li>
-          <li><a href="#services">Ceramic Coating</a></li>
-          <li><a href="#services">Mobile Wash</a></li>
+          <li><a href="#services">Headlight Restoration</a></li>
+          <li><a href="#services">Paint Protection</a></li>
+          <li><a href="#services">Maintenance Wash</a></li>
         </ul>
       </div>
       <div>
