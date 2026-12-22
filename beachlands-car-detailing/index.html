@@ -157,8 +157,9 @@
   .feature img{width:100%;height:clamp(220px,38vw,420px);object-fit:cover;display:block}
   .thumbs{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:18px}
   @media (min-width:700px){ .thumbs{grid-template-columns:repeat(4,1fr)} }
-  .thumbs figure{margin:0;background:var(--ink-2);border:1px solid var(--line);border-radius:var(--r-md);overflow:hidden}
+  .thumbs figure{position:relative;margin:0;background:var(--ink-2);border:1px solid var(--line);border-radius:var(--r-md);overflow:hidden}
   .thumbs img{width:100%;aspect-ratio:1/1;object-fit:cover;display:block}
+  .thumbs .badge{position:absolute;left:8px;bottom:8px;font-size:10px;letter-spacing:.08em;text-transform:uppercase;background:rgba(14,17,19,.78);color:var(--muted);padding:3px 6px;border-radius:4px}
 
   @media (prefers-reduced-motion:reduce){
     html{scroll-behavior:auto}
@@ -226,8 +227,10 @@
       <div class="thumbs">
         <figure><img src="https://lh3.googleusercontent.com/grass-cs/AL4_8WhxckEJbYLVmCs5p2ERazbfUANE_DDC5GjJ_UecuhzuXfRnB7kkZWkzbpDA2WqzB4bYA0OUS29KwFv0KsI3lYfocaRVgroIMo4NMcox4tPb9iopM5Z377NfONF1xpHTC1Q9dQTAF-Mm6SbI=s1600" alt="Beachlands Car Detailing — recent work" loading="lazy"></figure>
         <figure><img src="https://lh3.googleusercontent.com/grass-cs/AL4_8WgtnEOZos3WteI4O--xpwv34kQ33mRM5JPZZciVk-P1A4o5SX_YhTMbdiM6DnA1z2_VFbnLRuQWXnVVc42-pEvDbrKUMPbUFq2BRAiPuwizAzX48OQYCC7-QgwuGYijSzT5yDzJgCbypOg=s1600" alt="Beachlands Car Detailing — recent work" loading="lazy"></figure>
+        <figure class="is-stock"><img src="https://images.pexels.com/photos/14542677/pexels-photo-14542677.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="Stock photo for layout preview" loading="lazy"><span class="badge">Stock</span></figure>
+        <figure class="is-stock"><img src="https://images.pexels.com/photos/5233285/pexels-photo-5233285.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="Stock photo for layout preview" loading="lazy"><span class="badge">Stock</span></figure>
       </div>
-      <p class="area__note">Small photos: this business's own Google listing.</p>
+      <p class="area__note">Small photos: the business's own Google photos; stock images fill the gaps.</p>
     </div>
   </section>
 
