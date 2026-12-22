@@ -153,11 +153,12 @@
   .footer-legal{margin-top:var(--s3);padding-top:var(--s3);border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between;font-size:13px;color:var(--muted)}
   .footer-legal p{font-size:13px}
 
-  .gallery{display:grid;gap:16px}
-  @media (min-width:700px){ .gallery{grid-template-columns:1fr 1fr} }
-  .gallery figure{margin:0;background:var(--ink-2);border:1px solid var(--line);border-radius:var(--r-md);overflow:hidden}
-  .gallery img{width:100%;height:100%;aspect-ratio:4/3;object-fit:cover;display:block}
-  .gallery .span-2{grid-column:1/-1}
+  .feature{margin:0 0 10px;background:var(--ink-2);border:1px solid var(--line);border-radius:var(--r-lg);overflow:hidden}
+  .feature img{width:100%;height:clamp(220px,38vw,420px);object-fit:cover;display:block}
+  .thumbs{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:18px}
+  @media (min-width:700px){ .thumbs{grid-template-columns:repeat(4,1fr)} }
+  .thumbs figure{margin:0;background:var(--ink-2);border:1px solid var(--line);border-radius:var(--r-md);overflow:hidden}
+  .thumbs img{width:100%;aspect-ratio:1/1;object-fit:cover;display:block}
 
   @media (prefers-reduced-motion:reduce){
     html{scroll-behavior:auto}
@@ -217,15 +218,17 @@
   <section id="work">
     <div class="wrap">
       <div class="section-head">
-        <span class="eyebrow">Recent work</span>
-        <h2>From recent jobs</h2>
+        <span class="eyebrow">Gallery</span>
+        <h2>Quality you can see</h2>
       </div>
-      <div class="gallery">
-        <figure class="span-2"><img src="https://lh3.googleusercontent.com/grass-cs/AL4_8WiskyNSN3jC3lclNKmloLK4pq2eYC8AG0x2KreuRcL9NoXcz_MXHojPXLEtAAFKtV0RP474ryHz2cd7kB-7Vv6tIzcK0QfedydFmYwhV_PthRJiAZjaMobre-qfM-b39rRDg1UE=s1600" alt="Sam's Car Cleaning — recent work" loading="lazy"></figure>
+      <figure class="feature"><img src="https://images.pexels.com/photos/4876678/pexels-photo-4876678.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="Car detailing" loading="lazy"></figure>
+      <p class="area__note">Large image: stock photo for layout preview.</p>
+      <div class="thumbs">
+        <figure><img src="https://lh3.googleusercontent.com/grass-cs/AL4_8WiskyNSN3jC3lclNKmloLK4pq2eYC8AG0x2KreuRcL9NoXcz_MXHojPXLEtAAFKtV0RP474ryHz2cd7kB-7Vv6tIzcK0QfedydFmYwhV_PthRJiAZjaMobre-qfM-b39rRDg1UE=s1600" alt="Sam's Car Cleaning — recent work" loading="lazy"></figure>
         <figure><img src="https://lh3.googleusercontent.com/grass-cs/AL4_8Wj_4ygLXPXeOSkfvSQaZTJnTUH14csBYSXSPpozwpE7PBLbT-J2439-PG2v1cYqmtGjGKqpcktONFXnrFUtik7FpNK3BRIAoJafwX-jeXX8b1JQMG72GfHkJuxk9Mzz9BB1Fx-chA=s1600" alt="Sam's Car Cleaning — recent work" loading="lazy"></figure>
         <figure><img src="https://lh3.googleusercontent.com/grass-cs/AL4_8Wh4HQwJRgZr2aDA7XurKyhi4erkLizEYvbi0c7RI7kLKBg_Fy_lh5f2YGBU3C9VUvmrbcYQNSIDR-thl2zk05QsHt901D7pkhzYOiao8Catj29pdAdhsk9i7gIi-i_C3vFcurGQ=s1600" alt="Sam's Car Cleaning — recent work" loading="lazy"></figure>
       </div>
-      <p class="area__note">Photos from this business's Google listing.</p>
+      <p class="area__note">Small photos: this business's own Google listing.</p>
     </div>
   </section>
 
