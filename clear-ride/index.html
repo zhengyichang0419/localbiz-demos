@@ -69,7 +69,11 @@
   .section-head h2{font-size:clamp(24px,5vw,34px)}
   .section-head p{margin-top:12px;color:var(--muted);font-size:16px}
 
-  .hero{padding:var(--s4) 0 var(--s5);border-bottom:1px solid var(--line)}
+  .hero{position:relative;overflow:hidden;padding:var(--s4) 0 var(--s5);border-bottom:1px solid var(--line);background:#0E1113}
+  .hero::before{content:"";position:absolute;inset:0;background:url('https://images.pexels.com/photos/33093191/pexels-photo-33093191.jpeg?auto=compress&cs=tinysrgb&w=1600') center/cover no-repeat;opacity:.34}
+  .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,17,19,.5),rgba(14,17,19,.92))}
+  .hero .wrap{position:relative;z-index:1}
+  .hero-credit{display:block;margin-top:14px;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
   .hero .wrap{display:grid;gap:var(--s4)}
   .hero h1{font-size:clamp(30px,7.4vw,52px);letter-spacing:-.025em}
   .hero__sub{margin-top:var(--s2);color:var(--muted);font-size:17px;max-width:44ch}
@@ -149,6 +153,12 @@
   .footer-legal{margin-top:var(--s3);padding-top:var(--s3);border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between;font-size:13px;color:var(--muted)}
   .footer-legal p{font-size:13px}
 
+  .gallery{display:grid;gap:16px}
+  @media (min-width:700px){ .gallery{grid-template-columns:1fr 1fr} }
+  .gallery figure{margin:0;background:var(--ink-2);border:1px solid var(--line);border-radius:var(--r-md);overflow:hidden}
+  .gallery img{width:100%;height:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+  .gallery .span-2{grid-column:1/-1}
+
   @media (prefers-reduced-motion:reduce){
     html{scroll-behavior:auto}
     *{transition:none !important;animation:none !important}
@@ -199,6 +209,23 @@
         <blockquote>My car has never looked and felt so pristine. Meticulous detailing. If you want a high end finish call Jasper... Premium products, he has invested in top performance machinery and it shows.</blockquote>
         <figcaption><strong>Rupert G.</strong> — Google review, Oct 2026</figcaption>
       </figure>
+      <p class="hero-credit">Preview layout — stock photo placeholder.</p>
+    </div>
+  </section>
+
+
+  <section id="work">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Recent work</span>
+        <h2>From recent jobs</h2>
+      </div>
+      <div class="gallery">
+        <figure class="span-2"><img src="https://images.pexels.com/photos/14542677/pexels-photo-14542677.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="ClearRide Mobile Detailing — recent work" loading="lazy"></figure>
+        <figure><img src="https://images.pexels.com/photos/5233285/pexels-photo-5233285.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="ClearRide Mobile Detailing — recent work" loading="lazy"></figure>
+        <figure><img src="https://images.pexels.com/photos/4876678/pexels-photo-4876678.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="ClearRide Mobile Detailing — recent work" loading="lazy"></figure>
+      </div>
+      <p class="area__note">Stock imagery — for layout preview only; replace with this business's own photos.</p>
     </div>
   </section>
 
@@ -206,7 +233,7 @@
     <div class="wrap">
       <div class="section-head">
         <span class="eyebrow">Services</span>
-        <h2>Five ways to get your car back to new</h2>
+        <h2>What we do</h2>
         <p>Interior, exterior, full detail and paint protection — every visit is done by hand, at your place.</p>
       </div>
 
@@ -237,6 +264,12 @@
         </article>
         <article class="card">
           <div class="card__icon" aria-hidden="true">05</div>
+          <h3>Paint Correction</h3>
+          <p>Machine polishing to remove swirls, scratches and dull patches before protection goes on.</p>
+          <p class="card__price">Quote on request</p>
+        </article>
+        <article class="card">
+          <div class="card__icon" aria-hidden="true">06</div>
           <h3>Mobile Wash</h3>
           <p>A regular maintenance wash at your home or workplace.</p>
           <p class="card__price">Quote on request</p>
@@ -386,6 +419,7 @@
               <option>Interior Detail</option>
               <option>Full Detail</option>
               <option>Ceramic Coating</option>
+              <option>Paint Correction</option>
               <option>Mobile Wash</option>
             </select>
           </div>
@@ -419,6 +453,7 @@
           <li><a href="#services">Interior Detail</a></li>
           <li><a href="#services">Full Detail</a></li>
           <li><a href="#services">Ceramic Coating</a></li>
+          <li><a href="#services">Paint Correction</a></li>
           <li><a href="#services">Mobile Wash</a></li>
         </ul>
       </div>
